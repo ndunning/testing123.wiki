@@ -1,0 +1,1 @@
+The wiki holds all the answers. That's why the search is broken.
